@@ -31,8 +31,19 @@ For our purposes, year 2021 anno domini is year 1 of this new post pandæmic era
 #### otokonoko-tachi
 
 
+
 ## Documentation
 
 [Documentation](https://en.wikiversity.org/wiki/User:MarionCountyOregon)
 
+  
+## Appendix
+
+### bullfrogs.live
+### nazarene.ninja
+### jean.news
+### cindyskids.love
+### nakedmolerats.work
+### sissys.xyz
+### eugene.family
   

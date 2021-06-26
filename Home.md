@@ -1,5 +1,4 @@
 
-
 # 2021_Project %pro -ject :|: `ppy_1~ :|: . . .
 
  :|: `LIVE & well lived~ :|: . . . 
@@ -16,6 +15,20 @@ For our purposes, year 2021 anno domini is year 1 of this new post pandæmic era
 
 ## Definitions
 
+### lipschitz
+
+### kitemite
+
+### hajimemashite
+
+### dozoyoroshiku onegaishimasu
+
+### aishiteiru
+### -tachi
+### -ko
+### otoko
+#### otokonoko
+#### otokonoko-tachi
 
 
 ## Documentation

@@ -19,6 +19,6 @@ For our purposes, year 2021 anno domini is year 1 of this new post pandæmic era
 
 ## Documentation
 
-[Documentation](http://themetawiki.clu/w/index.php/User:VeronicaJeanAnderson)
+[Documentation](https://en.wikiversity.org/wiki/User:MarionCountyOregon)
 
   
